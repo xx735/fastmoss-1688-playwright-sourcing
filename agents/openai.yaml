@@ -1,0 +1,4 @@
+interface:
+  display_name: "FastMoss 1688 Sourcing"
+  short_description: "FastMoss to 1688 sourcing workflow"
+  default_prompt: "Use $fastmoss-1688-playwright-sourcing to research US + kitchen storage in FastMoss and source the best 1688 suppliers."
